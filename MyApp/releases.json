@@ -1,9 +1,9 @@
 {
   "appId": "MyApp",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "channel": "stable",
   "mandatory": true,
-  "releaseNotes": "第一次自动更新测试",
+  "releaseNotes": "第二次自动更新测试",
   "files": [
     {
       "relativePath": "update-test.txt",
